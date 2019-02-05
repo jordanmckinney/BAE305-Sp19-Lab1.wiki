@@ -45,8 +45,7 @@ Steps:
 * Install Arduino on Robot Chassis.
 * Connect the components as specified in the pictures below.
 
-        BAE305-Sp19-Lab1/file1[1].jpeg
-      
+![](https://github.com/jordanmckinney/BAE305-Sp19-Lab1/blob/master/file[1].png)      
 
 # Test Procedures
 See "Assembly Procedures" 

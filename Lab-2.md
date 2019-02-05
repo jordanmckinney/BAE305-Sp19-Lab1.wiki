@@ -17,6 +17,11 @@ Steps:
 * Slide one wheel onto the plastic shaft of the motor. Make sure to line up the flat edges of the motor shaft with the flat edges of the wheel.
 * Repeat the process for the second motor. Ensure the rounded sides of the motor mounts are facing the same way.
 2. Line Follower
+* 
+* Attach the 3 Line Follower Boards (Q) to the Line Follower Mount (I) such that the rectangular pegs in the Line Follower Mount poke through the mounting holes in the Line Follower Boards. Make sure the sensors are facing away/down from the clip of the mount.
+* Place the Line Follower Mount Plate (J) on top of the Line Follower Mount (I) so that the center clip of the mount is poking through the center slot of the plate.
+* 
+* 
 3. Chassis
 4. Main Board
 5. Batteries

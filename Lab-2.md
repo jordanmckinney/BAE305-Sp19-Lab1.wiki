@@ -45,11 +45,17 @@ Steps:
 * Install Arduino on Robot Chassis.
 * Connect the components as specified in the pictures below.
 
-![](https://github.com/jordanmckinney/BAE305-Sp19-Lab1/blob/master/file[1].png)      
-
+![](https://github.com/jordanmckinney/BAE305-Sp19-Lab1/blob/master/file[1].jpeg)      
+![](https://github.com/jordanmckinney/BAE305-Sp19-Lab1/blob/master/file1[1].jpeg)      
+![](https://github.com/jordanmckinney/BAE305-Sp19-Lab1/blob/master/file2[1].jpeg)      
+![](https://github.com/jordanmckinney/BAE305-Sp19-Lab1/blob/master/file3[1].jpeg)   
+![](https://github.com/jordanmckinney/BAE305-Sp19-Lab1/blob/master/file4[1].jpeg)     
+![](https://github.com/jordanmckinney/BAE305-Sp19-Lab1/blob/master/file5[1].jpeg)      
+ 
 # Test Procedures
-See "Assembly Procedures" 
+We used a black piece of tape on the floor to "steer" the robot. Ideally, the sensors on the front of the robot would sense when the robot veered off course and would send a signal to the wheel motor in order to correct the path of the robot.
+
 # Test Results
-We found that the equipment we used to take measurements was very accurate, if not exactly correct. We also learned quite a bit about how to use the oscilloscope and the function generator, which did not prove to be simple. Myself and my lab partners feel that we have learned to adequately use the following lab materials; the Digital Multimeter (DMM), an oscilloscope (O-scope), a Function Generator (F.G.) and a Direct Current Power Supply (DCPS). 
+We assembled the robot and connected the arduino to a computer that had been preprogramed to control the robot. The first time we tested it, our wheels spun two different ways. The solution for this was to switch the black and red wires of the wheel that was spinning the wrong way. The second time we tested the robot we found that the sensors were a bit too far off the ground.
 # Discussion
-We found that the function generator and the oscilloscope that we used were very sensitive, and that all settings had to be exactly correct for the equipment to perform the way we wanted it to. We had one small hiccup in our lab, the switch on the pen was flipped the wrong way, and it caused our data and oscilloscope graph to be off by at least 50 units. We earned to be very precise and careful in our lab set up.
+We found that we may need to make a few modifications to the height of the sensors on the front of the robot.

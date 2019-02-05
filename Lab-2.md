@@ -38,6 +38,12 @@ Steps:
 * Push the clip down into the vertical slots in the bottom chassis plate so it snaps in place.
 * Route the barrel jack cable out of the left side of the robot and up to the mainboard. 
 * Plug the barrel jack cable into the connector labeled v_in.
+6. Bread Board
+* Place the power supply stick on the half bread board. 
+* Place the TB6612 h-bridge on the mini breadboard.
+* Remove the paper from the sticky side and place the breadboards on the robot.
+* Install Arduino on Robot Chassis.
+* Connect the components as specified in the pictures below.
 
 
 # Test Procedures

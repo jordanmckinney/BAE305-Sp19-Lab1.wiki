@@ -17,14 +17,28 @@ Steps:
 * Slide one wheel onto the plastic shaft of the motor. Make sure to line up the flat edges of the motor shaft with the flat edges of the wheel.
 * Repeat the process for the second motor. Ensure the rounded sides of the motor mounts are facing the same way.
 2. Line Follower
-* 
-* Attach the 3 Line Follower Boards (Q) to the Line Follower Mount (I) such that the rectangular pegs in the Line Follower Mount poke through the mounting holes in the Line Follower Boards. Make sure the sensors are facing away/down from the clip of the mount.
-* Place the Line Follower Mount Plate (J) on top of the Line Follower Mount (I) so that the center clip of the mount is poking through the center slot of the plate.
-* 
-* 
+* Locate the two line follower boards, the line follower mount, the line follower mount plate, two red wires, two black wires, and two white wires.
+* Attach the two line follower boards to the line follower mount so the rectangular pegs in the line follower mount poke through the mounting holes in the line follower boards. Make sure the sensors are facing down from the clip of the mount.
+* Place the line follower mount plate on top of the line follower mount so that the center clip of the mount is poking through the center slot of the plate.
+* Attach one red wire to the VCC, one black wire to the GND, and one white wire to the OUT on the line follower boards. Repeat for the other line follower board. 
+* Locate the wide, rectangular slot near the front of the chassis and snap the line follower assembly in from the bottom side of the chassis. The cables should poke through the large hole in the bottom plate.
 3. Chassis
-4. Main Board
+* Locate the nub caster, four side struts, and top chassis plate.
+* Snap the nub caster into the slot on the back of the bottom chassis plate. Make sure the nub caster is on the bottom side.
+* Snap the four side struts into the diagonal slots on the four corners of the bottom chassis plate.
+* Position the top chassis plate over the bottom chassis plate – but do not snap the two plates together yet. Make sure that the front sides of each plate line up.
+* Route the wires and cables through the left and right oval slots in the top chassis plate. For the center line follower sensor, route this cable through the right oval slot. 
+* Line up the top chassis plate on top of all the struts, and carefully snap the top chassis plate onto the side struts and motor mounts. Snap each side strut individually into place. 
 5. Batteries
+* Locate the AA batteries, the battery holder, and battery pack clip.
+* Insert the AA batteries into the battery holder. 
+* Insert the battery holder with batteries into the back cavity of the robot. Position the battery holder so that the barrel jack cable comes out on the left side of the robot.
+* Insert the battery pack clip on top of the battery pack.
+* Twist and position the clip so that it rests on top of the battery pack.
+* Push the clip down into the vertical slots in the bottom chassis plate so it snaps in place.
+* Route the barrel jack cable out of the left side of the robot and up to the mainboard. 
+* Plug the barrel jack cable into the connector labeled v_in.
+
 
 # Test Procedures
 See "Assembly Procedures" 

@@ -22,23 +22,28 @@ Objective: Use the Arduino to control the movement of the robot.
 In this section of the lab, we programmed the Arduino to move the robot forward at different speeds (slow, medium, fast). Using this code we were able to time how long it takes for the robot to travel 10 feet at each speed, which we used in the next step of the lab.
 
 ![](https://github.com/jordanmckinney/BAE305-Sp19-Lab1/blob/master/slow.PNG)
+
 This is the coding we used for the slow speed.
 
 ![](https://github.com/jordanmckinney/BAE305-Sp19-Lab1/blob/master/forewarrd.PNG)
+
 This is the coding we used for the medium speed.
 
 ![](https://github.com/jordanmckinney/BAE305-Sp19-Lab1/blob/master/fast.PNG)
+
 This is the coding we used for the fast speed.
 
-
-
+The values we obtained from the procedure above helped us to create a program that caused the robot to travel forward for 10 feet, reverse, and travel backwards for 10 feet. We then were instructed to build a program that would sense when the robot was near black tape and would send a signal to the wheel motor to stop the robot where the black tape started. This coding is shown below.
 
 ![](https://github.com/jordanmckinney/BAE305-Sp19-Lab1/blob/master/stop.PNG)
 
-# Test Procedures
-We used a black piece of tape on the floor to "steer" the robot. Ideally, the sensors on the front of the robot would sense when the robot veered off course and would send a signal to the wheel motor in order to correct the path of the robot.
+# Testing
+We used a black piece of tape on the floor to signal where the robot should stop. Ideally, the sensors on the front of the robot would sense when the robot was near the black tape and would send a signal to the wheel motor to stop the robot where the black tape started. However, we had some troubles choosing the correct sensor values and performed part 1 of the lab several times before we finally selected the values shown in the code above. 
+We also tested different PWM values for the first portion of part 2 of the lab. When we changed the PWM values, it changed the speed at which the wheel motors turned, and increased or decreased the speed of the robot. In doing this, we were able to find the slowest and fastest possible speeds of the robot.
 
-# Test Results
-We assembled the robot and connected the arduino to a computer that had been preprogramed to control the robot. The first time we tested it, our wheels spun two different ways. The solution for this was to switch the black and red wires of the wheel that was spinning the wrong way. The second time we tested the robot we found that the sensors were a bit too far off the ground.
+
 # Discussion
-We found that we may need to make a few modifications to the height of the sensors on the front of the robot.
+Question: What is your cutoff value to distinguish between tape and no tape?
+The cutoff value we decided on was 3.3 volts. The sensors would read above 3.3V when placed above the black tape, and when above the plain tile they would read much smaller values.
+Question: What is the minimum output for the robot to move forward?
+The slowest speed we were able to get our robot to move forward at was 55.

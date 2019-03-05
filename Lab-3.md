@@ -1,3 +1,4 @@
+Lab 3  Circuit Simulation
 By: AJ Smith & Jordan McKinney
 Summary
 In this lab, we found the voltages and currents of two different circuits using Kirchhoff's Voltage Law and Kirchhoff's Current Law, calculated the voltage and currents of a potentiometer, and used TinkerCAD to practice arduino use.

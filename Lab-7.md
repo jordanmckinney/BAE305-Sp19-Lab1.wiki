@@ -14,42 +14,20 @@ We used the following code to get our robot to follow the tape. The code tells t
 ![](https://github.com/jordanmckinney/BAE305-Sp19-Lab1/blob/master/Lab%207%20Code.PNG)
 ![](https://github.com/jordanmckinney/BAE305-Sp19-Lab1/blob/master/Lab%207%20Code%20pt%202.PNG)
 
-
-Part 2- Move It, Move It
-Objective: Use the Arduino to control the movement of the robot.
-
-In this section of the lab, we programmed the Arduino to move the robot forward at different speeds (slow, medium, fast). Using this code we were able to time how long it takes for the robot to travel 10 feet at each speed, which we used in the next step of the lab.
-
-![](https://github.com/jordanmckinney/BAE305-Sp19-Lab1/blob/master/slow.PNG)
-
-This is the coding we used for the slow speed.
-
-![](https://github.com/jordanmckinney/BAE305-Sp19-Lab1/blob/master/forewarrd.PNG)
-
-This is the coding we used for the medium speed.
-
-![](https://github.com/jordanmckinney/BAE305-Sp19-Lab1/blob/master/fast.PNG)
-
-This is the coding we used for the fast speed.
-
-The values we obtained from the procedure above helped us to create a program that caused the robot to travel forward for 10 feet, reverse, and travel backwards for 10 feet. We then were instructed to build a program that would sense when the robot was near black tape and would send a signal to the wheel motor to stop the robot where the black tape started. This coding is shown below.
-
-![](https://github.com/jordanmckinney/BAE305-Sp19-Lab1/blob/master/stop.PNG)
-
 # Testing
-We used a black piece of tape on the floor to signal where the robot should stop. Ideally, the sensors on the front of the robot would sense when the robot was near the black tape and would send a signal to the wheel motor to stop the robot where the black tape started. However, we had some troubles choosing the correct sensor values and performed part 1 of the lab several times before we finally selected the values shown in the code above. 
-We also tested different PWM values for the first portion of part 2 of the lab. When we changed the PWM values, it changed the speed at which the wheel motors turned, and increased or decreased the speed of the robot. In doing this, we were able to find the slowest and fastest possible speeds of the robot.
+We used a black piece of tape on the floor to signal where the robot should stop. Ideally, the sensors on the front of the robot would sense when the robot was near the black tape and would send a signal to the wheel motor. Based on this signal the robot would correct its direction in order to keep the black tape between the two senors on the robot. We had some trouble with getting the robot to follow the line exactly. However, the most challenging part of this lab was getting the robot to complete the 180 degree turn once it reached the end of the black tape. We tested several different delay values and individual wheel speeds before we found a balance that worked. 
 
 
 # Discussion
-Question: What is your cutoff value to distinguish between tape and no tape?
-The cutoff value we decided on was 3.3 volts. The sensors would read above 3.3V when placed above the black tape, and when above the plain tile they would read much smaller values.
-Question: What is the minimum output for the robot to move forward?
-The slowest speed we were able to get our robot to move forward at was 55.
+Question: Do you want to set the speed based only upon the current sensor readings, or do you want to use the sensor readings to incrementally change the speed of the wheels, or some combination of both?
+We used the current sensor values to set the speed. We used the sensor values to help us set the speed of the wheels while the robot was supposed to be following the U shape. Then, based off of those speeds, we were able to set the speed needed to complete the turn. 
+
+Question: How can you keep the robot from zigzagging back and forth across the path, rather than smoothly converging on the path?
+In order to keep the  robot on the path of the tape we set the robot to correct itself by slowing one wheel while keeping the opposite wheel the same speed, this caused the robot to turn towards the slower wheel. In order to keep the robot from zigzagging back and forth across the path we set the slower wheel to a slower speed, but not drastically slow. In the last lab, the slowest speed we were able to get our robot to move forward at was 55. So instead of setting the speed of the robot to zero, we chose 
 
 
 
-Do you want to set the speed based only upon the current sensor readings, or do you want to use the sensor readings to incrementally change the speed of the wheels, or some combination of both?
 
 
-How can you keep the robot from zigzagging back and forth across the path, rather than smoothly converging on the path?
+
+

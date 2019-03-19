@@ -9,9 +9,10 @@ The objective of this lab was to use the light sensors to follow the line and tu
 1 Black U on the floor
 # Assembly Procedures
 
-We used the following code to get the sensors on the front of the robot to read voltage. We received measurements from three different types of light, ambient, flashlight, and black. Then we used the same procedure, but on the tie floor versus the black tape. We found that the voltage ranges were all different, and were able to use these measurements in the next part of our lab.
+We used the following code to get our robot to follow the tape. The code tells the Arduino to read the voltage from the sensors on the front of the robot, determine if that voltage is below the threshold we determined in lab 6, and based on the result either turn the motor on or off. 
 
-![](https://github.com/jordanmckinney/BAE305-Sp19-Lab1/blob/master/data%20collect.PNG)
+![](https://github.com/jordanmckinney/BAE305-Sp19-Lab1/blob/master/Lab%207%20Code.PNG)
+![](https://github.com/jordanmckinney/BAE305-Sp19-Lab1/blob/master/Lab%207%20Code%20pt%202.PNG)
 
 
 Part 2- Move It, Move It

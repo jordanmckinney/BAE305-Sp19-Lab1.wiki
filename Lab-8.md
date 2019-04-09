@@ -21,14 +21,12 @@ Some Wires
 
 # Assembly Procedures
 
-We used the following code to 
-followed delay, ramp up, max speed, ramp down, and repeat process. 
+We used the following code to follow delay, ramp up, max speed, ramp down, and repeat process. We then built the circuit as specified by the schematic and made small changes as needed for each iteration.
 
-![](https://github.com/jordanmckinney/BAE305-Sp19-Lab1/blob/master/Lab%207%20Code.PNG)
-![](https://github.com/jordanmckinney/BAE305-Sp19-Lab1/blob/master/Lab%207%20Code%20pt%202.PNG)
+![](https://github.com/jordanmckinney/BAE305-Sp19-Lab1/blob/master/lab%208%20code.jpeg)
 
 # Testing
-The first test was checking the value of the resistors by using the DMM to measure the actual resistance across each of the three resistors. For each circuit, voltage measurements were taken at the specified test points to ground on the schematics and across the specified components in the circuit.From these values, currents and gains could be calculated. The final testing step was uploading the Arduino code for part 7 onto the board and checking to see if it would follow the required speed control over the specified duration. 
+The first test was to check the value of the resistors by using the DMM to measure the actual resistance across each of the three resistors. For each circuit we took voltage measurements from the specified test points to ground on the schematics and across the specified components in the circuit. From these values we calculated currents and gains. The final testing step was uploading the Arduino code for part 7 onto the board and checking to see if it would follow the required speed control over the specified time. 
 
 
 # Discussion

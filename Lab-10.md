@@ -22,3 +22,4 @@ We intended the use of this app to notify an individual if someone has fallen. I
 
 *note: I do not have screenshots of the android screen, Stephen did not send them to me. 
 
+![](https://github.com/jordanmckinney/BAE305-Sp19-Lab1/blob/master/Lab10.aia)

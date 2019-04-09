@@ -10,7 +10,7 @@ The objective of this lab was to learn how to create apps for androids using a s
 
 We used the following code to get our app to sense when the cell phone had bee dropped. The app would then tell the cell phone to send a text message to another person and also notify the user that the phone had "fallen". We defined fallen to be a displacement magnitude greater than 20. 
 
-
+Screenshot 2019-04-01 16.19.53.png
 
 # Testing
 We used a black piece of tape on the floor to signal where the robot should stop. Ideally, the sensors on the front of the robot would sense when the robot was near the black tape and would send a signal to the wheel motor. Based on this signal the robot would correct its direction in order to keep the black tape between the two senors on the robot. We tested several different values of the wheel speeds until the robot smoothly followed the tape.

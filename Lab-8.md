@@ -2,7 +2,7 @@
 
 # By: Jordan McKinney 
 # Summary
-The objective of this lab was to learn how transistors may work as switches, and how to use current control devices. We used these components to create circuits that we used to measure voltages in order to test the transistor. We also utilized the transistor with Arduino to control the fan's speed over a duration of time.
+The objective of this lab was to learn how transistors may work as switches, and how to use current control devices. We used these components to create 5 different circuits that we used to measure voltages in order to test the transistor. We also utilized the transistor with Arduino to control the fan's speed over a duration of time.
 
 # Materials
 1 Computer with Arduino 
@@ -35,8 +35,19 @@ Resistors:
 ![](https://github.com/jordanmckinney/BAE305-Sp19-Lab1/blob/master/lab8data.png)
 
 Circuit 1:
+![](https://github.com/jordanmckinney/BAE305-Sp19-Lab1/blob/master/lab8data1.png)
 
 Circuit 2:
+![](https://github.com/jordanmckinney/BAE305-Sp19-Lab1/blob/master/lab8data2.png)
+
+Circuit 3:
+![](https://github.com/jordanmckinney/BAE305-Sp19-Lab1/blob/master/lab8data3.png)
+
+Circuit 4:
+![](https://github.com/jordanmckinney/BAE305-Sp19-Lab1/blob/master/lab8data4.png)
+
+Circuit 5:
+![](https://github.com/jordanmckinney/BAE305-Sp19-Lab1/blob/master/lab8data5.png)
 
 # Discussion
 Question 1: The current through the button for circuits 1 and 2 resulted in the exact same values across the LED.

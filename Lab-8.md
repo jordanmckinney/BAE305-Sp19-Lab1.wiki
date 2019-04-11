@@ -32,14 +32,10 @@ The first test was to check the value of the resistors by using the DMM to measu
 
 Below are the results from the tests we performed
 Resistors:
-![](https://github.com/jordanmckinney/BAE305-Sp19-Lab1/blob/master/lab8data.png)
 
 Circuit 1:
-![](https://github.com/jordanmckinney/BAE305-Sp19-Lab1/blob/master/lab8data1.png)
 
 Circuit 2:
-![](https://github.com/jordanmckinney/BAE305-Sp19-Lab1/blob/master/lab8data2.png)
-![](https://github.com/jordanmckinney/BAE305-Sp19-Lab1/blob/master/lab8data3.png)
 
 # Discussion
 Question 1: The current through the button for circuits 1 and 2 resulted in the exact same values across the LED.

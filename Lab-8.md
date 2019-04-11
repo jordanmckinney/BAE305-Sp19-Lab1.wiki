@@ -32,6 +32,7 @@ The first test was to check the value of the resistors by using the DMM to measu
 
 Below are the results from the tests we performed
 Resistors:
+![](https://github.com/jordanmckinney/BAE305-Sp19-Lab1/blob/master/lab8data.png)
 
 Circuit 1:
 
